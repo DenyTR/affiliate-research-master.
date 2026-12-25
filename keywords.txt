@@ -1,0 +1,6 @@
+fashion_pria|kaos pria,cargo pria,sepatu pria,sandal pria,jaket pria
+aksesori_kendaraan|aksesoris motor,aksesoris mobil,lampu mobil,holder hp mobil,karpet mobil
+gadget_hp|charger hp,kabel data,earphone,case hp,powerbank
+rumah_tangga|alat dapur,organizer rumah,alat kebersihan,peralatan rumah
+perawatan_diri|skincare pria,alat cukur,parfum pria,perawatan rambut
+alat_kerja|perkakas,obeng,bor listrik,alat bengkel
